@@ -11,6 +11,7 @@ My practice projects from the freeCodeCamp Responsive Web Design curriculum.
 - Event Hub
 - Catalog Table
 - Survey Form
+- Donate form
 
 ## Skills practised
 - HTML structure and semantic elements
