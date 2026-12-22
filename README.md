@@ -10,6 +10,7 @@ My practice projects from the freeCodeCamp Responsive Web Design curriculum.
 - Video Compilation Page
 - Event Hub
 - Catalog Table
+- Survey Form
 
 ## Skills practised
 - HTML structure and semantic elements
