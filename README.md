@@ -8,6 +8,7 @@ My practice projects from the freeCodeCamp Responsive Web Design curriculum.
 - Travel Agency Page
 - Audio and Video Player
 - Video Compilation Page
+- Event Hub
 
 ## Skills practised
 - HTML structure and semantic elements
