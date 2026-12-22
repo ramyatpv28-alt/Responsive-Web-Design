@@ -13,6 +13,7 @@ My practice projects from the freeCodeCamp Responsive Web Design curriculum.
 - Survey Form
 - Donate form
 - Checkout Form
+- Movie Review
 
 ## Skills practised
 - HTML structure and semantic elements
